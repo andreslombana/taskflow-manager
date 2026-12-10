@@ -1,8 +1,0 @@
-cd C:\Users\andre\taskflow-task-manager\backend
-php artisan serve
-
-cd C:\Users\andre\taskflow-task-manager\backend
-php artisan queue:work
-
-cd C:\Users\andre\taskflow-task-manager\frontend
-pnpm dev
