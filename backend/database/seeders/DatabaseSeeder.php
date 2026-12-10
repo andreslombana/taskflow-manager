@@ -38,7 +38,7 @@ class DatabaseSeeder extends Seeder
         // 2. Proyectos (2 activos + 1 archivado)
         $project1 = Project::factory()->create([
             'name' => 'Plataforma Web TaskFlow v2.0',
-            'description' => 'Migración de arquitectura monolítica hacia API REST en Laravel y frontend en Vue 3.',
+            'description' => 'API REST en Laravel y frontend en Vue 3.',
             'status' => 'activo',
             'owner_id' => $admin->id,
         ]);
